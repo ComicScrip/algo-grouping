@@ -1,3 +1,10 @@
+# Your goal
+
+Develop an algorithm that helps a trainer/teacher to make groups of students.
+
+You can take this app for example : https://trainer-tools.vercel.app/ 
+
+
 # Getting started
 
 ## Install dependencies
