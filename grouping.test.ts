@@ -40,16 +40,15 @@ describe("distributeIntoGroups", () => {
     ]);
   });
 
-  /*
+
   it("should work with any type in the original array", () => {
-    expect(
-      distributeIntoGroups([1, 2, 3, 4, 5, 6, 7], 4)
-    ).toEqual([
+    const result = distributeIntoGroups([1, 2, 3, 4, 5, 6, 7], 4)
+    expect(result).toEqual([
       [1, 5],
       [2, 6],
       [3, 7],
       [4]
     ]);
   })
-  */
+
 });
