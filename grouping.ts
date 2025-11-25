@@ -12,9 +12,8 @@ export default function distributeIntoGroups<ArrayElementType>(
 ): ArrayElementType[][] {
   const groupsOfStudents: any[][] = Array.from({ length: numberOfGroups }, () => [])
 
-  let groupIndex = 0
-  array.forEach((currentElement) => {
-    groupsOfStudents[groupIndex++ % numberOfGroups].push(currentElement)
+  array.forEach((currentElement, i) => {
+    groupsOfStudents[i % numberOfGroups].push(currentElement)
   })
 
   return groupsOfStudents
